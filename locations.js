@@ -1,0 +1,290 @@
+const geo={
+ "peony": {
+  "name": "曹州牡丹园",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区人民北路东门",
+  "target": "曹州牡丹园东门",
+  "query": "菏泽市牡丹区曹州牡丹园东门",
+  "lng": 115.50062,
+  "lat": 35.27801,
+  "credit": "牡丹区文化和旅游局",
+  "url": "http://www.mudan.gov.cn/2c908084831c4eb30183205259ac001f/2c9080888364f9ed0183ac6627b60088/2044587030134079488.html",
+  "alt": "牡丹花丛与双层亭阁"
+ },
+ "oldtown": {
+  "name": "曹州古城",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区曹州路青年湖公园北侧",
+  "target": "老城曹州景区",
+  "query": "菏泽市牡丹区老城曹州景区",
+  "lng": 115.450803,
+  "lat": 35.247014,
+  "credit": "大众网菏泽 · 梁永琪报道",
+  "url": "https://heze.dzwww.com/yw/202405/t20240523_14218761.htm",
+  "alt": "入夜后的老城曹州街区"
+ },
+ "museum": {
+  "name": "菏泽市博物馆",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区华英路537号",
+  "target": "菏泽市博物馆",
+  "query": "菏泽市牡丹区菏泽市博物馆",
+  "lng": 115.492355,
+  "lat": 35.234135,
+  "credit": "菏泽市博物馆官网",
+  "url": "http://www.hzsmuseum.com/summary.html",
+  "alt": "菏泽市博物馆正门与红色屋顶"
+ },
+ "heroes": {
+  "name": "水浒好汉城",
+  "district": "郓城县",
+  "address": "菏泽市郓城县西门街与富强路交汇处西南，南门售票处",
+  "target": "水浒好汉城南门售票处",
+  "query": "菏泽市郓城县水浒好汉城南门售票处",
+  "lng": 115.930878,
+  "lat": 35.581796,
+  "credit": "郓城水浒好汉城官网",
+  "url": "https://www.haohancheng.cn/",
+  "alt": "晚霞映照下的城楼"
+ },
+ "sunbin": {
+  "name": "孙膑旅游城",
+  "district": "鄄城县",
+  "address": "菏泽市鄄城县箕山镇孙膑旅游城游客服务中心",
+  "target": "孙膑旅游城游客服务中心",
+  "query": "菏泽市鄄城县孙膑旅游城游客服务中心",
+  "lng": 115.719678,
+  "lat": 35.639166,
+  "credit": "鄄城县人民政府办公室",
+  "url": "http://www.juancheng.gov.cn/88904/88912/1579757235855298560.html",
+  "alt": "孙膑旅游城内的白色群雕与园林"
+ },
+ "lake": {
+  "name": "浮龙湖生态旅游景区",
+  "district": "单县",
+  "address": "菏泽市单县浮岗镇浮龙湖游客服务中心",
+  "target": "浮龙湖生态旅游景区游客服务中心",
+  "query": "菏泽市单县浮龙湖生态旅游景区游客服务中心",
+  "lng": 115.963962,
+  "lat": 34.637096,
+  "credit": "大众网 · 张鹏、冉清晨报道",
+  "url": "https://www.dzwww.com/shandong/sdxwjxs/hz_132275/201512/t20151211_13489070.htm",
+  "alt": "夕阳下的单县浮龙湖与船只"
+ },
+ "baihua": {
+  "name": "曹州百花园",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区牡丹北路盛世·牡丹新城南区西侧",
+  "target": "曹州百花园",
+  "query": "菏泽市牡丹区曹州百花园",
+  "lng": 115.482385,
+  "lat": 35.273829,
+  "credit": "菏泽牡丹网",
+  "url": "http://www.hezemudan.com.cn/caozhoubaihuayuan.html",
+  "alt": "盛放的牡丹与古典长廊"
+ },
+ "memorial": {
+  "name": "冀鲁豫边区革命纪念馆",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区丹阳路与天香路交汇处西北",
+  "target": "冀鲁豫边区革命纪念馆南门",
+  "query": "菏泽市牡丹区冀鲁豫边区革命纪念馆南门",
+  "lng": 115.480436,
+  "lat": 35.241388,
+  "credit": "山东省民政厅",
+  "url": "http://mzt.shandong.gov.cn/art/2021/8/13/art_205229_10289559.html",
+  "alt": "纪念馆主楼与广场"
+ },
+ "tianxiang": {
+  "name": "天香公园",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区中华路1169号",
+  "target": "天香公园",
+  "query": "菏泽市牡丹区天香公园",
+  "lng": 115.47642,
+  "lat": 35.235664,
+  "credit": "菏泽牡丹网",
+  "url": "http://www.hezemudan.com.cn/tianxianggongyuan.html",
+  "alt": "湖岸的水榭与垂柳"
+ },
+ "zhaowang": {
+  "name": "赵王河公园",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区长城东路北侧，城建国际广场附近",
+  "target": "赵王河公园",
+  "query": "菏泽市牡丹区赵王河公园",
+  "lng": 115.507891,
+  "lat": 35.27075,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E8%B5%B5%E7%8E%8B%E6%B2%B3%E5%85%AC%E5%9B%AD/887878",
+  "alt": "从高处看沿河绿地与拱桥"
+ },
+ "jinshan": {
+  "name": "巨野金山景区",
+  "district": "巨野县",
+  "address": "菏泽市巨野县核桃园镇金山景区",
+  "target": "巨野金山旅游区",
+  "query": "菏泽市巨野县巨野金山旅游区",
+  "lng": 116.231259,
+  "lat": 35.234287,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E5%B7%A8%E9%87%8E%E9%87%91%E5%B1%B1/996292",
+  "alt": "山门前的彩绘牌坊"
+ },
+ "fangshan": {
+  "name": "仿山旅游景区",
+  "district": "定陶区",
+  "address": "菏泽市定陶区仿山镇仿山旅游区游客中心旁停车场",
+  "target": "仿山旅游区游客中心旁停车场",
+  "query": "菏泽市定陶区仿山旅游区游客中心旁停车场",
+  "lng": 115.551096,
+  "lat": 35.117553,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E4%BB%BF%E5%B1%B1/4903312",
+  "alt": "登山石阶两旁的柏树"
+ },
+ "wenting": {
+  "name": "文亭湖景区",
+  "district": "成武县",
+  "address": "菏泽市成武县文亭街道伯乐广场附近",
+  "target": "文亭湖景区",
+  "query": "菏泽市成武县文亭湖景区",
+  "lng": 115.869434,
+  "lat": 34.961064,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E6%88%90%E6%AD%A6%E5%8E%BF%E6%96%87%E4%BA%AD%E6%B9%96%E7%9C%81%E7%BA%A7%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD/20726098",
+  "alt": "湖畔长堤和远处的楼阁"
+ },
+ "forest": {
+  "name": "东明黄河森林公园",
+  "district": "东明县",
+  "address": "菏泽市东明县焦园乡东明黄河国家湿地公园附近",
+  "target": "东明黄河森林公园",
+  "query": "菏泽市东明县东明黄河森林公园",
+  "lng": 114.93934,
+  "lat": 35.006618,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E4%B8%9C%E6%98%8E%E9%BB%84%E6%B2%B3%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD/5019368",
+  "alt": "沿水而建的步道与凉亭"
+ },
+ "paifang": {
+  "name": "单县牌坊古城",
+  "district": "单县",
+  "address": "菏泽市单县南城街道三元广场附近",
+  "target": "单县牌坊古城游客服务中心",
+  "query": "菏泽市单县单县牌坊古城游客服务中心",
+  "lng": 116.085829,
+  "lat": 34.793131,
+  "credit": "快懂百科",
+  "url": "https://www.baike.com/wiki/%E5%8D%95%E5%8E%BF%E7%89%8C%E5%9D%8A/274154",
+  "alt": "古城街巷里的石雕牌坊"
+ },
+ "hithium": {
+  "name": "山东海辰储能",
+  "district": "鲁西新区",
+  "address": "菏泽市鲁西新区岳程街道上海路东侧渤海路777号",
+  "target": "山东海辰储能科技有限公司",
+  "query": "菏泽市山东海辰储能科技有限公司",
+  "lng": null,
+  "lat": null
+ },
+ "theatre": {
+  "name": "菏泽大剧院",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区丹阳街道",
+  "target": "菏泽市大剧院",
+  "query": "菏泽市大剧院",
+  "lng": 115.488087,
+  "lat": 35.245696
+ },
+ "inzone": {
+  "name": "银座和谐广场",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区长城东路银座和谐广场停车场",
+  "target": "银座和谐广场(菏泽和谐店)-停车场",
+  "query": "菏泽市银座和谐广场(菏泽和谐店)-停车场",
+  "lng": 115.501394,
+  "lat": 35.275806
+ },
+ "jiahe": {
+  "name": "佳和城",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区中华路佳和城",
+  "target": "佳和城城市中心",
+  "query": "菏泽市佳和城城市中心",
+  "lng": 115.461567,
+  "lat": 35.234321
+ },
+ "jiali": {
+  "name": "佳和里",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区牡丹路与黄河路交叉口西南角",
+  "target": "菏泽佳和里",
+  "query": "菏泽佳和里",
+  "lng": 115.468804,
+  "lat": 35.258639
+ },
+ "wanda": {
+  "name": "菏泽万达广场",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区长江路万达广场",
+  "target": "万达广场(菏泽牡丹店)",
+  "query": "菏泽市万达广场(菏泽牡丹店)",
+  "lng": 115.475522,
+  "lat": 35.224197
+ },
+ "east": {
+  "name": "菏泽东站",
+  "district": "定陶区",
+  "address": "菏泽市定陶区菏泽东站",
+  "target": "菏泽东站",
+  "query": "菏泽东站",
+  "lng": 115.563359,
+  "lat": 35.183752
+ },
+ "station": {
+  "name": "菏泽站",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区中华路东端",
+  "target": "菏泽火车站",
+  "query": "菏泽火车站",
+  "lng": 115.506374,
+  "lat": 35.230794
+ },
+ "airport": {
+  "name": "菏泽牡丹机场",
+  "district": "定陶区",
+  "address": "菏泽市定陶区孟海镇菏泽牡丹机场航站楼",
+  "target": "菏泽牡丹机场航站楼",
+  "query": "菏泽牡丹机场航站楼",
+  "lng": 115.737263,
+  "lat": 35.213189
+ },
+ "road": {
+  "name": "东方红大街",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区南华街与东方红大街交叉口",
+  "target": "南华街与东方红大街交叉口",
+  "query": "菏泽市南华街与东方红大街交叉口",
+  "lng": 115.450708,
+  "lat": 35.246949
+ },
+ "street": {
+  "name": "老城曹州古街",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区老城曹州街区",
+  "target": "老城曹州古街",
+  "query": "菏泽市牡丹区老城曹州古街",
+  "lng": null,
+  "lat": null
+ },
+ "night": {
+  "name": "老城曹州夜市",
+  "district": "牡丹区",
+  "address": "菏泽市牡丹区老城曹州街区",
+  "target": "老城曹州夜市",
+  "query": "菏泽市牡丹区老城曹州夜市",
+  "lng": null,
+  "lat": null
+ }
+};

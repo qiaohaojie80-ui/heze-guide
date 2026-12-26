@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffdf8">
+<meta name="description" content="来菏泽，赏国色品烟火。点开手绘地图，看看15处菏泽景点的实景照片和介绍，选一条路线出发。">
+<title>海辰手绘菏泽地图 · 菏泽旅游导览</title>
+<link rel="icon" type="image/svg+xml" href="img/flower.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="img/heze.png" as="image">
+<script defer src="locations.js"></script>
+<script defer src="content.js"></script><script defer src="guide.js"></script>
+</head>
+<body>
+<div id="app">
+<header>
+ <button class="brand" aria-label="返回手绘地图" data-page="map"><img src="img/flower.svg" alt=""><span>海辰手绘菏泽地图</span></button>
+ <nav aria-label="导览栏目">
+  <button data-page="map" aria-current="page"><i data-i="map"></i>手绘地图</button>
+  <button data-page="routes"><i data-i="route"></i>游览路线</button>
+  <button data-page="food"><i data-i="food"></i>菏泽美食</button>
+ </nav>
+ <div class="tools">
+ <button data-action="search" aria-label="搜索地点"><i data-i="search"></i><span>搜索地点</span></button>
+ <button data-action="share" aria-label="分享二维码"><i data-i="qr"></i><span>分享</span></button>
+ </div>
+</header>
+<main id="map" class="page" aria-label="手绘地图">
+ <section id="atlas" aria-label="菏泽互动地图">
+  <div id="viewport" tabindex="0" aria-label="拖动地图，双指或用加减号缩放，点击景点查看详情">
+   <div id="canvas"><img width="2481" height="1684" src="img/heze.png" alt="海辰手绘菏泽地图，标有景点、商圈和交通枢纽" draggable="false" fetchpriority="high"></div>
+  </div>
+  <div id="mapHint"><i data-i="hand"></i><span>拖动地图，点景点看实景</span></div>
+  <div class="zoom">
+   <button data-action="reset" aria-label="还原地图" title="还原地图"><i data-i="reset"></i></button>
+   <div><button data-action="plus" aria-label="放大地图" title="放大"><i data-i="plus"></i></button><button data-action="minus" aria-label="缩小地图" title="缩小"><i data-i="minus"></i></button></div>
+  </div>
+  <button class="overview" data-action="overview"><i data-i="expand"></i><span>查看全图</span></button>
+ </section>
+ <aside>
+  <div class="panelHead"><h2>推荐景点</h2><button data-action="catalog"><i data-i="list"></i>全部地点</button></div>
+  <div id="recs"></div>
+ </aside>
+</main>
+<main id="routes" class="page subpage" hidden><div class="content"></div></main>
+<main id="food" class="page subpage" hidden><div class="content"></div></main>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="inside"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>请在手机浏览器中开启 JavaScript，查看景点照片、介绍和导航。</noscript>
+</body>
+</html>
+
